@@ -1,0 +1,15 @@
+1. ¿Qué ventajas observas en la versión orientada a objetos?
+
+Permite organizar mejor el código, separar responsabilidades y reutilizar las clases sin repetir código.
+
+2. ¿Qué parte del código resultó más clara o fácil de mantener?
+
+La clase Producto, porque encapsula los datos y las operaciones del producto en un solo lugar.
+
+3. ¿Cómo podrías extender el programa para manejar más productos?
+
+Aumentando el tamaño del arreglo o usando una lista como ArrayList<Producto> para agregar productos sin límite.
+
+4. ¿Podrías agregar una clase Tienda que contenga los productos y calcule el total?
+
+Sí, creando una clase Tienda que tenga una lista de productos y un método que recorra todos los productos para sumar el total.
